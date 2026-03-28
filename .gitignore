@@ -1,0 +1,167 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+!src/frontend/src/lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual Environment
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+.venv/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+*.ipynb_checkpoints/
+.jupyter/
+
+# Machine Learning
+notebooks/index_store/
+#*.pkl
+
+*.joblib
+*.h5
+*.hdf5
+*.model
+*.weights
+*.ckpt
+*.pt
+*.pth
+mlruns/
+runs/
+*.log
+catboost_info/
+
+
+# Data files
+
+*.tsv
+*.parquet
+*.feather
+*.xml
+*.xlsx
+*.xls
+!**/example.csv
+!**/sample.csv
+
+# MLflow
+mlruns/
+mlartifacts/
+
+# Models (keep only small examples)
+#models/*.pkl
+#models/*.joblib
+#!models/example_*.pkl
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+*.env
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+*.sublime-project
+*.sublime-workspace
+
+# Docker
+*.log
+docker-compose.override.yml
+
+# API Keys and Secrets
+secrets/
+*.key
+*.pem
+credentials.json
+token.json
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+.nox/
+coverage.xml
+*.cover
+.hypothesis/
+
+# FastAPI / API
+instance/
+.cache/
+
+# Node.js / React (for frontend)
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnp/
+.pnp.js
+.npm
+.yarn/
+yarn.lock
+
+# React build
+frontend/build/
+frontend/dist/
+frontend/.cache/
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+.pnpm-debug.log*
+
+# OS
+.DS_Store
+Thumbs.db
+Desktop.ini
+.cursor/
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+*.temp
+*.bak
+*.swp
+*.swo
+
+# Database
+*.sqlite
+*.sqlite3
+data/chat_history.db
+
+# Monitoring
+prometheus_data/
+grafana_data/
+
